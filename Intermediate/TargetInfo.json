@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "NavesLAB01USFX",
+			"Path": "C:\\Users\\luisi\\OneDrive\\Desktop\\NavesLAB01USFX\\Source\\NavesLAB01USFX.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "NavesLAB01USFXEditor",
+			"Path": "C:\\Users\\luisi\\OneDrive\\Desktop\\NavesLAB01USFX\\Source\\NavesLAB01USFXEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

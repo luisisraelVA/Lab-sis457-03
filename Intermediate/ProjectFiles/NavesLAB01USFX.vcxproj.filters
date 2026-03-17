@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\NavesLAB01USFX.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{A6F0C923-3331-49DB-8968-5BBBB60ED60C}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\NavesLAB01USFX.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\NavesLAB01USFXEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.gitattributes" />
+    <None Include="..\..\.gitignore" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{C55E257A-9E98-4F69-A66D-AC5F20982B0F}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\NavesLAB01USFX">
+      <UniqueIdentifier>{065A5229-D40E-47B8-95C3-890CFB1987F7}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\NavesLAB01USFX\Enemigo.cpp">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesLAB01USFX\Enemigo.h">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </ClInclude>
+    <None Include="..\..\Source\NavesLAB01USFX\NavesLAB01USFX.Build.cs">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\NavesLAB01USFX\NavesLAB01USFX.cpp">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesLAB01USFX\NavesLAB01USFX.h">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesLAB01USFX\NavesLAB01USFXGameMode.cpp">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesLAB01USFX\NavesLAB01USFXGameMode.h">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesLAB01USFX\NavesLAB01USFXPawn.cpp">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesLAB01USFX\NavesLAB01USFXPawn.h">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesLAB01USFX\NavesLAB01USFXProjectile.cpp">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesLAB01USFX\NavesLAB01USFXProjectile.h">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,5 @@
+C:\Users\luisi\OneDrive\Desktop\NavesLAB01USFX\Intermediate\Build\Win64\UE4Editor\Development\NavesLAB01USFX\Definitions.NavesLAB01USFX.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/GeneratedCppIncludes.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/MetaData.h
+C:\Users\luisi\OneDrive\Desktop\NavesLAB01USFX\Source\NavesLAB01USFX/NavesLAB01USFXProjectile.h
+C:\Users\luisi\OneDrive\Desktop\NavesLAB01USFX\Intermediate\Build\Win64\UE4Editor\Inc\NavesLAB01USFX\NavesLAB01USFXProjectile.generated.h

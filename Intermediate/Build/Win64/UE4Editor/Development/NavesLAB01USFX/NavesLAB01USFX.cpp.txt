@@ -1,0 +1,2 @@
+C:\Users\luisi\OneDrive\Desktop\NavesLAB01USFX\Intermediate\Build\Win64\UE4Editor\Development\NavesLAB01USFX\Definitions.NavesLAB01USFX.h
+C:\Users\luisi\OneDrive\Desktop\NavesLAB01USFX\Source\NavesLAB01USFX\NavesLAB01USFX.h
